@@ -1,0 +1,30 @@
+gradle-wrapper.jar
+/.gradle
+/captures/
+/gradlew
+/gradlew.bat
+/local.properties
+GeneratedPluginRegistrant.java
+
+# Remember to never publicly share your keystore.
+# See https://flutter.dev/to/reference-keystore
+key.properties
+**/*.keystore
+**/*.jks
+# .gitignore
+node_modules/
+.idea/
+.vscode/
+*.log
+*.exe
+*.pdf
+*.jpg
+*.png
+*.zip
+*.msi
+*.lnk
+*.docx
+*.csv
+*.svg
+*.DS_Store
+*.iml

@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "718937727436",
+    "project_id": "wallpaper-87d1b",
+    "storage_bucket": "wallpaper-87d1b.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:718937727436:android:eb676a55218efbaabffd69",
+        "android_client_info": {
+          "package_name": "com.example.college_project"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "718937727436-upnnhd77sdl4v0e7akh1ne85fmksqo1c.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.college_project",
+            "certificate_hash": "238fc5be8170dc18bf58e1377199d40bd857f101"
+          }
+        },
+        {
+          "client_id": "718937727436-fbgtudbqh9et7ldvqcuoi5i87hi88vn4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCm8gLn4hVBJNcx9v1yvabfy5Epzjy6dEI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "718937727436-fbgtudbqh9et7ldvqcuoi5i87hi88vn4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "718937727436-u70ueufbtr3h46j9nbrakm7vh07cffe7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.collegeProject"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
